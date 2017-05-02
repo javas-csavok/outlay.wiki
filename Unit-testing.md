@@ -19,6 +19,8 @@ Mocked method calls:
 `context.getResources().
 getIdentifier(pVariableName, pResourcename, context.getPackageName())`
 
+And this is the way I mocked them:
+
 
 `when(testCategory.getIcon()).thenReturn("test-icon.png");`
 `when(testCategory.getColor()).thenReturn(3);`
@@ -27,7 +29,15 @@ getIdentifier(pVariableName, pResourcename, context.getPackageName())`
 `when(testContext.getResources()).thenReturn(testResources);`
 `when(testResources.getIdentifier("pvar", "integer", "packagename")).thenReturn(0);`
 
+I started testing the **getXYZIcon** methods as well, where I came across a problem. Creating a new **IconicsDrawable** object calls its prepare method in which it assigns the mIconPaint variable a newly created object as value, and calls its setStyle method, for which i got the following exception: 
 
+`java.lang.RuntimeException: Method setStyle in android.graphics.Paint` 
+
+I was able to resolve this issue by adding few lines to the **build.gradle**.
+
+`testOptions { unitTests.returnDefaultValues = true }`
+
+This makes sure, that the test does not depend on any particular behaviour of the Android platform.
 
 # ResourceUtils
 @KBalint1991
