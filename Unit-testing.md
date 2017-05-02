@@ -1,11 +1,11 @@
 We started the unit testing with the Utils package, because at first that seemed like the most "unit testable".
 
 # DeviceUtils
-    Robin and Gabor
+@robnn and @Razgore
 
 # IconUtils 
-    Peter
+@stahopeti
 
 # ResourceUtils
-    Balint
+@KBalint1991
 
