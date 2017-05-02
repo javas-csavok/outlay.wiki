@@ -13,10 +13,11 @@ I made unit tests for three methods of the IconUtils class. The test for **getAl
 Mocked method calls:
 
 `ResourceUtils.getIntegerResource(printView.getContext()`
- >>
-   `getResourceId(context, stringResName, "integer")`
-   >>
-      `context.getResources().getIdentifier(pVariableName, pResourcename, context.getPackageName())`
+>>
+`getResourceId(context, stringResName, "integer")`
+>>
+`context.getResources().
+getIdentifier(pVariableName, pResourcename, context.getPackageName())`
 
 
 `when(testCategory.getIcon()).thenReturn("test-icon.png");`
