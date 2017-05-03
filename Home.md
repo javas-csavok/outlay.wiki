@@ -3,4 +3,4 @@
 * Second phase to check the source with a static analysis, we have choosed the sonarQube for this, and here is the wiki page for it: https://sonarqube.com/dashboard?id=a1b2c3
 * Third phase was to create unit tests, we selected three classes to test, these can be seen [here](https://github.com/javas-csavok/outlay/wiki/Unit-testing).
 * After the unit tests, we manaed to check the tests coverage with IntelliJ integrated coverage measure tool, but we integrated a jacoco plugin into the gradle, wich can generate reports. [Check it out!](https://github.com/javas-csavok/outlay/wiki/Integrating-jacoco-report-generation-with-the-project)
-* Because of problems with the code(dependency not injected, cant mock method scoped objects, etc.), we cant get the coverage more than the actual percent in the utils package.
+* Because of problems with the code(dependency not injected, cant mock method scoped objects, etc.), we cant raise the coverage above the actual percent in the utils package.
