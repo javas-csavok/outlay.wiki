@@ -1,3 +1,1 @@
-It took a bit longer than expected, @stahopeti, @Razgore and @KBalint1991 worked on it for about 3 hours, because the basic gradle jacoco dependency not worked too good. After that I (@robnn) started to research about the problem and found a pre configured jacoco plugin, tried it out and just worked fine since f43909d13704d1840fe0b105435e66120a2f50c5. 
-
-The plugin: https://github.com/arturdm/jacoco-android-gradle-plugin
+It took a bit longer than expected, @stahopeti, @Razgore and @KBalint1991 worked on it for about 3 hours, because the basic gradle jacoco dependency not worked too good. After that I (@robnn) started to research about the problem and found a pre configured jacoco plugin, tried it out and just worked fine since [this commit](https://github.com/javas-csavok/outlay/commit/f43909d13704d1840fe0b105435e66120a2f50c5)dm/jacoco-android-gradle-plugin
