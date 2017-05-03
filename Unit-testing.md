@@ -68,4 +68,4 @@ The first method i was testing was the **getRandomColor** method, where I had to
 
 In the end I veryfied all of the calls, as I did in all of the other tests.
 
-
+After this test i tested the **getIntegerResource** and the **getStringResource** method, where I also checked, if the method fails, if the given Context parameter is null, and it worked as expected. The **try catch block** in the called function seems a little bit useless, as the only way it throws exception is, when the Context null is.
