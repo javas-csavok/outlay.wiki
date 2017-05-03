@@ -5,8 +5,8 @@ We started the unit testing with the Utils package, because at first that seemed
 
 We made unit tests for 4 methods in the DeviceUtils class. We encountered a few problems during testing the class:
 
-*There were some problems with the screenSize method, because the method is not returning the value, just putting the testable things in a method scoped object.
-*The getActionBarheight method cannot tested if the branch is true, because we cant mock the method scoped TypedValue object, or make the branch true with a when.
+* There were some problems with the screenSize method, because the method is not returning the value, just putting the testable things in a method scoped object.
+* The getActionBarheight method cannot tested if the branch is true, because we cant mock the method scoped TypedValue object, or make the branch true with a when.
 
 # IconUtils 
 @stahopeti
