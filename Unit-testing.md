@@ -62,8 +62,10 @@ For all of the test cases, i had to mock a couple of resource, using Mockito.
         'assetManager = Mockito.mock(AssetManager.class);'
 
 The first method i was testing was the **getRandomColor** method, where I had to come up with an idea, how to test random or at least pseudo random behaviour. I decided, that i will close out the randomness, and test, whether the method works correctly, with only one option to return. As the called method contains a chain of calls, i had to define some things first of all:
+
         'when(context.getResources()).thenReturn(resources);'
         'when(resources.getIntArray(app.outlay.R.array.categoryColors)).thenReturn(colorArray);'
+
 In the end I veryfied all of the calls, as I did in all of the other tests.
 
 
