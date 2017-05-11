@@ -1,4 +1,4 @@
-We started the unit testing with the Utils package, because at first that seemed like the most "unit testable". Turned out it is not as straight forward as we expected.
+We started the unit testing with the Utils package, because at first that seemed like the most "unit testable". Turned out to be not as straight forward as we expected.
 
 # DeviceUtils
 @robnn and @Razgore
